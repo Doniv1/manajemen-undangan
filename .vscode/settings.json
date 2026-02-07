@@ -1,0 +1,5 @@
+{
+    "debug.chrome.useV3": true,
+    "workbench.externalBrowser": "chrome",
+    "files.autoSave": "afterDelay"
+}
