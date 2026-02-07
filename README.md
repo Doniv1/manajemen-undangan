@@ -7,7 +7,7 @@ Aplikasi manajemen undangan pernikahan digital berbasis web yang dibangun menggu
 - **Dashboard Admin**: Statistik ringkas mengenai total tamu, kehadiran, dan ucapan.
 - **Manajemen Undangan**:
     - Edit informasi mempelai (Pria & Wanita).
-    - Atur jadwal & lokasi acara (Akad & Resepsi) dengan integrasi Google Maps.
+    - Atur jadwal & lokasi acara (Akad & Resepsi).
     - Upload foto galeri & musik latar.
     - Kustomisasi tema & teks kutipan.
 - **Manajemen Tamu**:
@@ -133,7 +133,7 @@ Setelah login, Anda akan diarahkan ke Dashboard.
 ### 3. Kelola Tamu
 
 - Masuk ke menu **Tamu**.
-- Tambah tamu secara manual atau gunakan fitur Import.
+- Tambah tamu secara manual.
 - Anda bisa mencetak QR Code tamu untuk diselipkan di undangan fisik.
 - Link undangan personal untuk tamu: `http://127.0.0.1:8000/undangan/slug-undangan/nama-tamu`.
 
